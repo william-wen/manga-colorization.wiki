@@ -20,23 +20,6 @@ Stores the user's input image in the "uploads" directory and image directory and
     ]
 }
 ```
-
-## POST /correct-output
-This endpoint is called when the output of the model is good enough. It copies the model output over to the ground truth and stores the predicted tags in the database.
-
-### Request
-```
-{
-	"image_serial": "7100000.jpg",
-	"actual_main_tag": 419,
-	"tags": [419, 27, 48486]
-}
-```
-
-### Response
-```
-"" (empty string)
-```
 ## PATCH /correct-output/<id>
 This endpoint is called when the output of the model is good enough. It copies the model output over to the ground truth, updates the main tag column in the "images" table, and stores tags in the "actual_tags" table.
 ### Request
