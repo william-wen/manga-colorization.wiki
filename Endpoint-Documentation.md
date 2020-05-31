@@ -20,7 +20,7 @@ Stores the user's input image in the "uploads" directory and image directory and
     ]
 }
 ```
-## PATCH /correct-output/<id>
+## PATCH /correct-output/:id
 This endpoint is called when the output of the model is good enough. It copies the model output over to the ground truth, updates the main tag column in the "images" table, and stores tags in the "actual_tags" table.
 ### Request
 ```
@@ -35,7 +35,7 @@ This endpoint is called when the output of the model is good enough. It copies t
 "" (empty string)
 ```
 
-/incorrect-output/<id>
+/incorrect-output/:id
 This endpoint is called when the output of the model is **NOT** good enough. It takes in a ground truth image and tags from a form.
 ### Request
 ```
