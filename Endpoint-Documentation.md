@@ -57,8 +57,8 @@ This endpoint is called when the output of the model is **NOT** good enough. It 
 ```
 {
     "image": <file>,
-    "actual_main_tag": 419,
-    "tags": [419, 27, 48486]
+    "actual_main_tag": "アナログ",
+    "tags": ["女の子", "泣カセテミロ", "アナログ"]
 }
 ```
 
