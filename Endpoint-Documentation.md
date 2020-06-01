@@ -29,19 +29,9 @@ Returns the image to the user to validate whether it's good enough.
 }
 ```
 ### Response
-{
-    "image_serial": "7100000.jpg"
-}
 ```
 {
-    "id": 1,
-    "image_directory": "7100000.jpg",
-    "predicted_main_tag": 27,
-    "predicted_tags": [
-        27,
-        31,
-        30
-    ]
+    "image_serial": "7100000.jpg"
 }
 ```
 ## PATCH /correct-output/:id
