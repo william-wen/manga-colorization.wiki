@@ -31,7 +31,9 @@ Returns the image to the user to validate whether it's good enough.
 ### Response
 ```
 {
-    "image_serial": "7100000.jpg"
+    "image_serial": "7100000.jpg",
+    "predicted_main_tags": 419,
+    "predicted_tags": [25, 26, 27]
 }
 ```
 ## PATCH /correct-output/:id
