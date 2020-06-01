@@ -51,7 +51,7 @@ This endpoint is called when the output of the model is good enough. It copies t
 "" (empty string)
 ```
 
-/incorrect-output/:id
+## PATCH /incorrect-output/:id
 This endpoint is called when the output of the model is **NOT** good enough. It takes in a ground truth image and tags from a form.
 ### Request
 ```
